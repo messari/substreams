@@ -135,3 +135,7 @@ The schema for this file can be found in `./config/schemas/subgraphs.schema.json
   ...
 }
 ```
+
+## Development
+
+For local development instructions, see the [docs](./docs) directory.
